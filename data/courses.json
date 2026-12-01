@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Python Basics",
+    "description": "Learn Puthon Fundamentals",
+    "target_completion_date": "2026-12-31",
+    "status": "Not Started"
+  }
+]
